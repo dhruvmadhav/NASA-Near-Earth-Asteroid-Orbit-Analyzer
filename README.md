@@ -53,8 +53,8 @@ Using an assumed average rocky asteroid density of $\rho = 3,000\text{ kg/m}^3$ 
 1. Clone the repository and navigate into the project directory:
 
    ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/dhruvmadhav/NASA-Near-Earth-Asteroid-Orbit-Analyzer.git
+   cd NASA-Near-Earth-Asteroid-Orbit-Analyzer
    ```
 2. Compile all Java source files:
 
